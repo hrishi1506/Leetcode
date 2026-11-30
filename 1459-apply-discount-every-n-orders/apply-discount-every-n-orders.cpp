@@ -16,7 +16,7 @@ public:
         cnt++;
         double ans = 0;
         for(int i =0 ; i < product.size() ; i++){
-            ans += (double)amount[i] * mapp[product[i]];
+            ans += amount[i] * mapp[product[i]];
         }
 
         if(cnt % n == 0){
