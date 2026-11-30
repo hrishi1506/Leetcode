@@ -1,8 +1,10 @@
 class Solution {
 public:
+        using ll = long long;
+
     const long long mod = 1e9+7;
-    long long solve(long long base , int exp){
-        long long res = 1;
+    ll solve(ll base , int exp){
+        ll res = 1;
         base %= mod;
 
         while(exp > 0){
@@ -23,7 +25,7 @@ public:
         int free = min(n,k);
         int commit = max(0,n-k);
 
-        long long ans  = solve(26,free) * solve(25,commit) % mod;
+        ll ans  = solve(26,free) * solve(25,commit) % mod;
         return (int)ans;
     }
 };
