@@ -6,7 +6,7 @@ public:
         while(i <= j){
             if(s[i] == s[j]){
                 return i;
-                break;
+                
             }
                 
             i++;j--;
