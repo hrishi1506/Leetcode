@@ -1,15 +1,17 @@
 class Solution {
 public:
     long long maxProduct(vector<int>& nums) {
-        
-        int n = nums.size();
-        for(int i = 0 ; i < n; i++){
-            nums[i] = abs(nums[i]);
-        }
+        static const int L = 2;
 
-        sort(nums.begin(),nums.end());
-        long long ans = 1;
-        ans *= 1LL*nums[n-1]*nums[n-2];
-        return ans*100000;
+        vector<int> top(L);
+        for (auto x : nums) {
+            x = abs(x);
+            for (auto& y: top) {
+                if (x > y) {
+                    swap(x, y);
+                }
+            }
+        }
+        return 1e5 * top[0] * top[1];
     }
 };
